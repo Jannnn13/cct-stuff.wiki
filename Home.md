@@ -1,4 +1,4 @@
 # Wiki for CC:Tweaked Stuff
 
 Pages of content:
-- None yet :(
+- [AFS/Advanced Filesystem](../AFS)
